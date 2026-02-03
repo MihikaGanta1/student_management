@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Spring Flowers School</a>
+
+            <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+        aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+</button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="collapse" data-bs-target="#timetable">TimeTable</a>
+
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#timetable">TimeTable</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container my-4">
+        <div class="content-wrapper">
+
+         
+           <div class="card p-4 mb-4 text-center">
+    <h4>Welcome Students </h4>
+    <p>Click the button below to view your class timetable.</p>
+
+    <button class="btn btn-primary"
+            data-bs-toggle="collapse"
+            data-bs-target="#timetable">
+        View TimeTable
+    </button>
+</div>
+
+
+            <!-- Timetable Section -->
+            <div id="timetable" class="card p-3">
+                <h4 class="text-center mb-3">Class Time Table</h4>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped text-center">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>Day</th>
+                                <th>9-10</th>
+                                <th>10-11</th>
+                                <th>11-12</th>
+                                <th>1-2</th>
+                                <th>2-3</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monday</td>
+                                <td>Operating Systems</td>
+                                <td>Computer Networks</td>
+                                <td>Python</td>
+                                <td>Javascript</td>
+                                <td>Sports</td>
+                            </tr>
+                            <tr>
+                                <td>Tuesday</td>
+                                <td>Physics</td>
+                                <td>Chemistry</td>
+                                <td>Operating Systems</td>
+                                <td>Computer</td>
+                                <td>Library</td>
+                            </tr>
+                            <tr>
+                                <td>Wednesday</td>
+                                <td>Computer Networks</td>
+                                <td>Operating Systems</td>
+                                <td>Python</td>
+                                <td>Library</td>
+                                <td>Sports</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
